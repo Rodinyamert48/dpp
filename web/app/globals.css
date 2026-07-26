@@ -1,0 +1,196 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+  background: #0a2036;
+  color: #eaf3ff;
+}
+
+/* ---------- React Flow theme overrides ---------- */
+.react-flow {
+  background: #0a2036;
+}
+
+.react-flow__renderer {
+  background-image: linear-gradient(rgba(79, 195, 247, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(79, 195, 247, 0.09) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.react-flow__edge-path {
+  stroke: #4fc3f7;
+  stroke-width: 1.75;
+  filter: drop-shadow(0 0 3px rgba(79, 195, 247, 0.45));
+}
+
+.react-flow__edge.selected .react-flow__edge-path,
+.react-flow__edge:hover .react-flow__edge-path {
+  stroke: #f2b84b;
+  filter: drop-shadow(0 0 5px rgba(242, 184, 75, 0.6));
+}
+
+.react-flow__connectionline path {
+  stroke: #f2b84b;
+  stroke-width: 1.75;
+  stroke-dasharray: 4 3;
+}
+
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid #4fc3f7;
+  background: #0a2036;
+  border-radius: 2px;
+}
+
+.react-flow__handle:hover {
+  background: #4fc3f7;
+}
+
+.react-flow__handle.exec {
+  border-radius: 0;
+  transform: rotate(45deg);
+  width: 9px;
+  height: 9px;
+  border-color: #f2b84b;
+}
+
+.react-flow__controls {
+  background: #0f2947;
+  border: 1px solid #1c4b78;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.react-flow__controls button {
+  background: #0f2947;
+  border-bottom: 1px solid #1c4b78;
+  fill: #eaf3ff;
+  color: #eaf3ff;
+}
+
+.react-flow__controls button:hover {
+  background: #123255;
+}
+
+.react-flow__attribution {
+  background: transparent;
+  color: #4a6f92;
+}
+
+/* ---------- Blueprint node card ---------- */
+.bp-node {
+  position: relative;
+  min-width: 220px;
+  border-radius: 4px;
+  background: #0f2947;
+  border: 1px solid #1c4b78;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.bp-node::before,
+.bp-node::after,
+.bp-node .tick-br,
+.bp-node .tick-bl {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-color: #4fc3f7;
+  opacity: 0.8;
+}
+
+.bp-node::before {
+  top: -1px;
+  left: -1px;
+  border-top: 1.5px solid;
+  border-left: 1.5px solid;
+}
+
+.bp-node::after {
+  top: -1px;
+  right: -1px;
+  border-top: 1.5px solid;
+  border-right: 1.5px solid;
+}
+
+.bp-node .tick-bl {
+  bottom: -1px;
+  left: -1px;
+  border-bottom: 1.5px solid #4fc3f7;
+  border-left: 1.5px solid #4fc3f7;
+}
+
+.bp-node .tick-br {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 1.5px solid #4fc3f7;
+  border-right: 1.5px solid #4fc3f7;
+}
+
+.bp-node.selected {
+  border-color: #f2b84b;
+  box-shadow: 0 0 0 1px #f2b84b, 0 4px 22px rgba(242, 184, 75, 0.25);
+}
+
+.bp-node-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-bottom: 1px solid #1c4b78;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+  color: #eaf3ff;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+.bp-node-body {
+  padding: 9px 10px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bp-field label {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #7fa8ce;
+  margin-bottom: 2px;
+}
+
+.bp-field input,
+.bp-field select {
+  width: 100%;
+  background: #0a2036;
+  border: 1px solid #1c4b78;
+  border-radius: 3px;
+  padding: 4px 7px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: #eaf3ff;
+  outline: none;
+}
+
+.bp-field input:focus,
+.bp-field select:focus {
+  border-color: #4fc3f7;
+}
+
+/* scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1c4b78 transparent;
+}
