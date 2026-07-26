@@ -1,0 +1,98 @@
+{
+    "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+    "name": "D++",
+    "scopeName": "source.dpp",
+    "fileTypes": ["dpp"],
+    "patterns": [
+        {
+            "include": "#comments"
+        },
+        {
+            "include": "#strings"
+        },
+        {
+            "include": "#numbers"
+        },
+        {
+            "include": "#keywords"
+        },
+        {
+            "include": "#type_keywords"
+        },
+        {
+            "include": "#boolean_literals"
+        },
+        {
+            "include": "#operators"
+        }
+    ],
+    "repository": {
+        "comments": {
+            "patterns": [
+                {
+                    "match": "#.*$",
+                    "name": "comment.line.number-sign.dpp"
+                }
+            ]
+        },
+        "strings": {
+            "patterns": [
+                {
+                    "begin": "\"",
+                    "end": "\"",
+                    "name": "string.quoted.double.dpp",
+                    "patterns": [
+                        {
+                            "match": "\\\\.",
+                            "name": "constant.character.escape.dpp"
+                        }
+                    ]
+                }
+            ]
+        },
+        "numbers": {
+            "patterns": [
+                {
+                    "match": "\\b[0-9]+(\\.[0-9]+)?\\b",
+                    "name": "constant.numeric.dpp"
+                }
+            ]
+        },
+        "keywords": {
+            "patterns": [
+                {
+                    "match": "\\b(say|eger|degilse|iken|dongu|dan|fonksiyon|don)\\b",
+                    "name": "keyword.control.dpp"
+                },
+                {
+                    "match": "\\b(oku)\\b",
+                    "name": "keyword.control.dpp"
+                }
+            ]
+        },
+        "type_keywords": {
+            "patterns": [
+                {
+                    "match": "\\b(int|float|str|bool)\\b",
+                    "name": "storage.type.dpp"
+                }
+            ]
+        },
+        "boolean_literals": {
+            "patterns": [
+                {
+                    "match": "\\b(dogru|yanlis)\\b",
+                    "name": "constant.language.dpp"
+                }
+            ]
+        },
+        "operators": {
+            "patterns": [
+                {
+                    "match": "==|!=|>=|<=|>|<|\\+|\\-|\\*|/|%|=",
+                    "name": "keyword.operator.dpp"
+                }
+            ]
+        }
+    }
+}

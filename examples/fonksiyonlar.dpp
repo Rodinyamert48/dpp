@@ -1,0 +1,24 @@
+# Fonksiyon Ornekleri
+
+fonksiyon selam():
+    say "Merhaba!"
+
+fonksiyon kisi_selam(isim):
+    say "Merhaba " + isim
+
+fonksiyon topla(a, b):
+    don a + b
+
+fonksiyon faktoriyel(n):
+    int sonuc = 1
+    iken n > 1:
+        sonuc = sonuc * n
+        n = n - 1
+    don sonuc
+
+selam()
+kisi_selam("Ali")
+
+say ""
+say "5 + 3 = " + str(topla(5, 3))
+say "6! = " + str(faktoriyel(6))

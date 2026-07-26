@@ -1,0 +1,23 @@
+# Sayi Tahmin Oyunu
+# Not: Bu program kullanicidan girdi bekler
+
+int hedef = 42
+int deneme = 0
+int tahmin = 0
+
+say "Sayi Tahmin Oyunu!"
+say "1 ile 100 arasinda bir sayi tuttum."
+
+iken tahmin != hedef:
+    str girdi = oku "Tahmininiz: "
+    tahmin = int(girdi)
+    deneme = deneme + 1
+
+    eger tahmin < hedef:
+        say "Daha buyuk"
+    degilse:
+        eger tahmin > hedef:
+            say "Daha kucuk"
+        degilse:
+            say "Bildiniz!"
+            say "Deneme sayisi: " + str(deneme)

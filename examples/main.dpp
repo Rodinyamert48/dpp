@@ -1,0 +1,24 @@
+# D++ (DPP) Ornek Program
+# Ilk programimiz
+
+say "D++ Programlama Diline Hos Geldiniz!"
+say ""
+
+str isim = "Mert"
+int yas = 16
+float boy = 1.85
+bool ogrenci = dogru
+
+say "Isim: " + isim
+say "Yas: " + str(yas)
+say "Boy: " + str(boy)
+
+say ""
+
+eger yas >= 18:
+    say "Yetiskin"
+    say "Ehliyet alabilirsin"
+
+degilse:
+    say "Cocuk"
+    say "Buyumeye devam et"

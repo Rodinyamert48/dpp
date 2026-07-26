@@ -1,0 +1,37 @@
+{
+    "name": "dpp-language",
+    "displayName": "D++ (DPP) Language Support",
+    "description": "D++ programlama dili icin syntax highlighting, auto-indent ve dil destegi",
+    "version": "1.0.0",
+    "publisher": "dpp-lang",
+    "license": "MIT",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "contributes": {
+        "languages": [
+            {
+                "id": "dpp",
+                "aliases": [
+                    "D++",
+                    "DPP",
+                    "dpp"
+                ],
+                "extensions": [
+                    ".dpp"
+                ],
+                "configuration": ".vscode/language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "dpp",
+                "scopeName": "source.dpp",
+                "path": "syntaxes/dpp.tmLanguage.json"
+            }
+        ]
+    }
+}

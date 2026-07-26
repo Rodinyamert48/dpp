@@ -1,0 +1,112 @@
+# D++ Tum Ozellik Testi
+
+say "=== D++ Dil Testi ==="
+say ""
+
+# 1. Degisken tanimlama
+say "--- Degiskenler ---"
+int tamsayi = 42
+float ondalik = 3.14
+str yazi = "Merhaba"
+bool mantik = dogru
+
+say tamsayi
+say ondalik
+say yazi
+say mantik
+
+# 2. Aritmetik islemler
+say "--- Aritmetik ---"
+say 10 + 5
+say 10 - 5
+say 10 * 5
+say 10 / 3
+say 10 % 3
+
+# 3. Karsilastirma
+say "--- Karsilastirma ---"
+int a = 5
+int b = 10
+
+eger a < b:
+    say "a < b"
+eger a == 5:
+    say "a = 5"
+eger b != a:
+    say "b != a"
+eger b >= 10:
+    say "b >= 10"
+
+# 4. If-else
+say "--- If-Else ---"
+int yas = 16
+
+eger yas >= 18:
+    say "Yetiskin"
+degilse:
+    say "Cocuk"
+
+# 5. For dongusu
+say "--- For Dongusu ---"
+int toplam = 0
+dongu i = 1 dan 5:
+    toplam = toplam + i
+say "Toplam (1-5): "
+say toplam
+
+# 6. While dongusu
+say "--- While Dongusu ---"
+int sayac = 0
+iken sayac < 3:
+    say sayac
+    sayac = sayac + 1
+
+# 7. Fonksiyonlar
+say "--- Fonksiyonlar ---"
+
+fonksiyon selamla(isim):
+    say "Merhaba " + isim
+
+fonksiyon kare(sayi):
+    don sayi * sayi
+
+fonksiyon iki_kat(sayi):
+    say "Iki kati: "
+    say sayi * 2
+
+selamla("D++")
+say kare(5)
+iki_kat(7)
+
+# 8. Tip donusumu
+say "--- Tip Donusumu ---"
+int x = 10
+say str(x)
+say int("42")
+say float(3)
+
+# 9. Boolean
+say "--- Boolean ---"
+bool dogru_mu = dogru
+bool yanlis_mi = yanlis
+
+eger dogru_mu:
+    say "Dogru calisiyor"
+
+eger 2 > 1:
+    say "2 > 1"
+
+# 10. Ic ice if
+say "--- Icice If ---"
+int not = 85
+
+eger not >= 50:
+    eger not >= 85:
+        say "Pekiyi"
+    degilse:
+        say "Gecti"
+degilse:
+    say "Kaldi"
+
+say ""
+say "=== Test Tamamlandi ==="

@@ -1,0 +1,17 @@
+# Dongu Ornekleri
+
+say "For Dongusu:"
+dongu i = 1 dan 5:
+    say "Sayi: " + str(i)
+
+say ""
+say "While Dongusu:"
+int x = 0
+iken x < 5:
+    say "x = " + str(x)
+    x = x + 1
+
+say ""
+say "Carpim Tablosu (3):"
+dongu i = 1 dan 10:
+    say "3 x " + str(i) + " = " + str(3 * i)

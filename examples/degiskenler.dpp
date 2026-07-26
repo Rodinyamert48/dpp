@@ -1,0 +1,19 @@
+# Degisken Turleri
+
+int tam_sayi = 42
+float ondalik = 3.14
+str metin = "Merhaba D++"
+bool mantik = dogru
+
+say "int: " + str(tam_sayi)
+say "float: " + str(ondalik)
+say "str: " + metin
+say "bool: " + str(mantik)
+
+# Degiskenlerle islemler
+say ""
+say "Islemler:"
+say str(tam_sayi + 10)
+say str(tam_sayi - 10)
+say str(tam_sayi * 2)
+say str(tam_sayi / 2)

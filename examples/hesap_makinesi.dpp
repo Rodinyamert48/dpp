@@ -1,0 +1,38 @@
+# Basit Hesap Makinesi
+
+fonksiyon topla(a, b):
+    say a + b
+
+fonksiyon cikar(a, b):
+    say a - b
+
+fonksiyon carp(a, b):
+    say a * b
+
+fonksiyon bol(a, b):
+    eger b == 0:
+        say "Sifira bolemezsin!"
+    degilse:
+        say a / b
+
+say "Hesap Makinesi"
+say "1. Topla"
+say "2. Cikar"
+say "3. Carp"
+say "4. Bol"
+say ""
+
+int secim = 5
+int x = 10
+int y = 3
+
+eger secim == 1:
+    topla(x, y)
+eger secim == 2:
+    cikar(x, y)
+eger secim == 3:
+    carp(x, y)
+eger secim == 4:
+    bol(x, y)
+degilse:
+    say "Gecersiz secim"

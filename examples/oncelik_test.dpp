@@ -1,0 +1,10 @@
+# Operator Oncelik Testi
+
+say 5 + 3 * 2
+say (5 + 3) * 2
+say 10 / 2 + 3
+say 10 % 3
+say -5 + 10
+say 5 > 3
+say 10 == 10
+say 5 != 3
